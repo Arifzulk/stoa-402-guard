@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-05T09:02:38.411Z",
+  "receipt": {
+    "serviceId": "ed1bd215",
+    "paymentId": "d6c81114c13611b7",
+    "block": 130535499,
+    "payer": "0xd67985b4a2712c0a86f30A41F7D4545C28a8749b",
+    "payTo": "0x198c5C93259BEacd55862B8bEA0474a78441f995",
+    "amountAtomic": "10000",
+    "txHash": "0x5c329bb6cfdfb771abe46a495e5425b0b7e4e543d018944fd09c7a2b3b60b66e",
+    "header": "stoa3009:ed1bd215:d6c81114c13611b7:130535499:0xd67985b4a2712c0a86f30A41F7D4545C28a8749b",
+    "terms": {
+      "network": "eip155:4663",
+      "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "payTo": "0x198c5C93259BEacd55862B8bEA0474a78441f995",
+      "maxAmountRequired": "10000",
+      "nonce": "0x0110be2b468ed8ca068960a5e19c92fe79c6151e061195b2b9627f43ba9da1ae",
+      "resource": "https://stoadex.com/api/v1/services/example/brief",
+      "scheme": "exact",
+      "x402Version": 1
+    }
+  },
+  "resultSummary": "HTTP 200 from ed1bd215"
+}
